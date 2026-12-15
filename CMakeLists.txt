@@ -13,4 +13,5 @@ add_executable(cryptoalgo
         frey_ruck.cpp
         smart_attack.cpp
         invalid_curve_attack.cpp
-        twist_attack.cpp)
+        twist_attack.cpp
+        ecdsa_nonce_attack.cpp)
