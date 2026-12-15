@@ -8,4 +8,6 @@ add_executable(cryptoalgo
         base_num.hpp
         rho.cpp
         kangaroo.cpp
-        pohlig_hellman.cpp)
+        pohlig_hellman.cpp
+        mov.cpp
+        frey_ruck.cpp)

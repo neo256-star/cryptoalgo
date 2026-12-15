@@ -33,14 +33,27 @@ u64 sub_mod(u64 a, u64 b, u64 mod) {
         return (a >= b) ? (a - b) : (mod - ((b - a) % mod)) % mod;
 }
 
+
 //modular multiplication
 u64 mul_mod(u64 a, u64 b, u64 mod) {
         unsigned __int128 prod = static_cast<unsigned __int128>(a % mod) * (b % mod);
         return static_cast<u64>(prod % mod);
 }
 
+//modular exponentiation
+u64 pow_mod(u64 base, u64 exp, u64 mod) {
+        u64 res = 1 % mod;
+        base %= mod;
+        while (exp > 0) {
+                if (exp & 1ULL) res = mul_mod(res, base, mod);
+                base = mul_mod(base, base, mod);
+                exp >>= 1ULL;
+        }
+        return res;
+}
+
 //using ax + my =gcd(a,m)
-i64 ext_gcd(i64 a, i64 m, i64& x, i64& y) {
+i64 ext_gcd(i64 a, i64 m, i64& x, i64& y){
         if (m == 0) {
                 x = 1;
                 y = 0;
