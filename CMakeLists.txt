@@ -7,4 +7,5 @@ add_executable(cryptoalgo
         babystepgiantstep.cpp
         base_num.hpp
         rho.cpp
-        kangaroo.cpp)
+        kangaroo.cpp
+        pohlig_hellman.cpp)
