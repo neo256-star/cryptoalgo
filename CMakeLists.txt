@@ -10,4 +10,7 @@ add_executable(cryptoalgo
         kangaroo.cpp
         pohlig_hellman.cpp
         mov.cpp
-        frey_ruck.cpp)
+        frey_ruck.cpp
+        smart_attack.cpp
+        invalid_curve_attack.cpp
+        twist_attack.cpp)
