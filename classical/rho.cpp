@@ -2,10 +2,10 @@
 // Created by User on 11/12/2026.
 //
 
-#include "base_num.hpp"
 #include <random>
+#include "../include/base_num.hpp"
 
-//We walk through the group in a pseudo-random way,
+// We walk through the group in a pseudo-random way,
 //and track each point as a combination of the two things we know:
 
 //X = a·G + b·Q        (a, b are known integers mod n)

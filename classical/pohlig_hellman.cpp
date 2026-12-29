@@ -2,8 +2,8 @@
 // Created by User on 12/12/2026.
 //
 
-#include "base_num.hpp"
 #include <vector>
+#include "../include/base_num.hpp"
 
 // Trial division returning pairs of (prime q, exponent e) where n = prod q^e
 std::vector<std::pair<u64, u64> > factorize_order(u64 n) {

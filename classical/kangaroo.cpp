@@ -3,8 +3,8 @@
 //
 
 
-#include "base_num.hpp"
 #include <vector>
+#include "../include/base_num.hpp"
 
 bool pollard_kangaroo(
     const Curve& c,

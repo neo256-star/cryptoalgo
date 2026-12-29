@@ -4,14 +4,21 @@ project(cryptoalgo)
 set(CMAKE_CXX_STANDARD 14)
 
 add_executable(cryptoalgo
-        babystepgiantstep.cpp
-        base_num.hpp
-        rho.cpp
-        kangaroo.cpp
-        pohlig_hellman.cpp
-        mov.cpp
-        frey_ruck.cpp
-        smart_attack.cpp
-        invalid_curve_attack.cpp
-        twist_attack.cpp
-        ecdsa_nonce_attack.cpp)
+        classical/babystepgiantstep.cpp
+        include/base_num.hpp
+        classical/rho.cpp
+        classical/kangaroo.cpp
+        classical/pohlig_hellman.cpp
+        classical/mov.cpp
+        classical/frey_ruck.cpp
+        classical/smart_attack.cpp
+        classical/invalid_curve_attack.cpp
+        classical/twist_attack.cpp
+        classical/ecdsa_nonce_attack.cpp
+        algebraic/weil_descent.cpp
+        algebraic/groebner_semaev.cpp
+        algebraic/pairing_reduction.cpp)
+
+target_include_directories(cryptoalgo PRIVATE
+        "${CMAKE_CURRENT_SOURCE_DIR}/include"
+)

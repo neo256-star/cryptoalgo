@@ -2,12 +2,11 @@
 // Created by User on 15/12/2026.
 //
 
-#include "base_num.hpp"
 #include <vector>
+#include "../include/base_num.hpp"
 
 
-
-//Quadratic Extension Field F_{p^2} = F_p[i] / (i^2 + 1) --------------------
+// Quadratic Extension Field F_{p^2} = F_p[i] / (i^2 + 1) --------------------
 // Valid when p == 3 (mod 4), where -1 is a quadratic non-residue mod p.
 
 struct Fp2 {
